@@ -1,9 +1,11 @@
 # -*- coding: utf-8 -*-
-"""幂等注入 PWA 支持到 index.html，并生成应用图标。
+"""幂等注入 PWA 支持到 index.html，生成应用图标，并按内容哈希刷新 sw.js 版本号。
 
 用法：python src/inject_pwa.py
-重复运行不会重复插入标签。
+重复运行不会重复插入标签；只要缓存资源内容变化，版本号自动变化。
 """
+import hashlib
+import json
 import re
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
@@ -95,3 +97,58 @@ if 'id="pwa-registration"' not in s:
 HTML.write_text(s, encoding="utf-8")
 print("index.html injected:", HTML.stat().st_size, "bytes")
 print("title:", re.search(r"<title>(.*?)</title>", s).group(1))
+
+
+# ---------- 版本号 = 缓存资源内容指纹 ----------
+# 不把 version.json 自身纳入哈希，避免自引用；它只是哈希的派生清单。
+CACHE_ASSETS = [
+    "index.html",
+    "manifest.json",
+    "icons/icon-192.png",
+    "icons/icon-512.png",
+    "icons/icon-maskable-512.png",
+]
+
+
+def build_content_version():
+    digest = hashlib.sha256()
+    entries = []
+    for rel in CACHE_ASSETS:
+        path = ROOT / rel
+        if not path.exists():
+            raise SystemExit("missing cache asset: " + rel)
+        data = path.read_bytes()
+        digest.update(rel.encode("utf-8"))
+        digest.update(data)
+        entries.append({
+            "path": "./" + rel,
+            "bytes": len(data),
+            "sha256": hashlib.sha256(data).hexdigest()[:16],
+        })
+
+    ver = digest.hexdigest()[:12]
+    cache = "jingfang-" + ver
+
+    (ROOT / "version.json").write_text(
+        json.dumps({"cache": cache, "contentHash": ver, "assets": entries},
+                   ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+
+    sw_path = ROOT / "sw.js"
+    sw = sw_path.read_text(encoding="utf-8")
+    sw, n = re.subn(
+        r"const CACHE = '[^']*';",
+        "const CACHE = '" + cache + "';",
+        sw,
+        count=1,
+    )
+    if n != 1:
+        raise SystemExit("sw.js: CACHE declaration not found")
+    sw_path.write_text(sw, encoding="utf-8")
+
+    print("cache version:", cache)
+    print("version.json:", (ROOT / "version.json").stat().st_size, "bytes")
+
+
+build_content_version()

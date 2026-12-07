@@ -42,9 +42,9 @@ APK 为 **debug 签名**，包名 `com.goukyy.jingfang.tcm`，最低 Android 7.0
 ### PWA 安装与离线
 
 - **安装**：用 Chrome / Edge / 安卓浏览器打开在线地址，地址栏会出现「安装」图标，或在浏览器菜单选「安装应用」；iOS Safari 用「添加到主屏幕」。安装后以独立窗口启动，无浏览器地址栏。
-- **离线**：首次联网打开后，`sw.js` 会把页面、清单与图标（约 14MB）写入缓存，之后断网也能完整使用（已实测断网重载可用）。
-- **更新**：页面改动后需同步递增 `sw.js` 顶部的 `CACHE` 版本号（当前 `jingfang-v5-pwa-1`），新版本激活时会自动清理旧缓存。
-- **图标与元数据**：`manifest.json` 提供名称、主题色与 192/512 图标（含 maskable 版）；`src/inject_pwa.py` 可幂等重建图标与注入代码，重复运行不会产生重复标签。
+- **离线**：首次联网打开后，`sw.js` 会把页面、清单、版本清单与图标（约 14MB）写入缓存，之后断网也能完整使用（已实测断网重载可用）。
+- **更新（自动）**：缓存版本号由 `src/inject_pwa.py` 按页面、清单与图标的 SHA-256 内容指纹自动生成（形如 `jingfang-c5dd7674b497`），**无需手动递增**。改动任一缓存资源后运行 `python src/inject_pwa.py`，`sw.js` 版本号与 `version.json` 会同步刷新；新版本激活时自动清理旧缓存。即使跳过构建脚本直接改页面，联网打开时也会后台静默刷新缓存内容，下次打开即为新版。
+- **图标与元数据**：`manifest.json` 提供名称、主题色与 192/512 图标（含 maskable 版）；`src/inject_pwa.py` 可幂等重建图标与注入代码，重复运行不会产生重复标签。`version.json` 记录当前版本号与各资源指纹，便于核对线上版本。
 - **原生包内**：APK 的 WebView 环境（`capacitor://`/`file://`）不注册 Service Worker，完全不影响原有用法；页面数据本来就是内嵌离线可用的。
 
 ---
@@ -70,7 +70,8 @@ APK 为 **debug 签名**，包名 `com.goukyy.jingfang.tcm`，最低 Android 7.0
 jingfang-repo/
 ├── index.html                 # 五语言完整离线应用（单文件）
 ├── manifest.json              # PWA 清单（名称/主题色/图标）
-├── sw.js                      # Service Worker（离线缓存）
+├── sw.js                      # Service Worker（版本号由内容哈希自动注入）
+├── version.json               # 当前缓存版本与各资源指纹
 ├── icons/                     # PWA 图标 192 / 512 / maskable-512
 ├── releases/                  # Android APK
 ├── screenshots/               # 五语言/导览/四诊/检索截图

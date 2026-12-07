@@ -1,0 +1,31 @@
+{
+  "cache": "jingfang-c5dd7674b497",
+  "contentHash": "c5dd7674b497",
+  "assets": [
+    {
+      "path": "./index.html",
+      "bytes": 13669055,
+      "sha256": "4d76c7f9abfaff67"
+    },
+    {
+      "path": "./manifest.json",
+      "bytes": 714,
+      "sha256": "c713165b0e208509"
+    },
+    {
+      "path": "./icons/icon-192.png",
+      "bytes": 5035,
+      "sha256": "c09d0abbba43a9dd"
+    },
+    {
+      "path": "./icons/icon-512.png",
+      "bytes": 13794,
+      "sha256": "17c429719fb847de"
+    },
+    {
+      "path": "./icons/icon-maskable-512.png",
+      "bytes": 10612,
+      "sha256": "f11acb57cf03eca4"
+    }
+  ]
+}
