@@ -1,0 +1,24 @@
+# 构建与依赖产物
+node_modules/
+.gradle/
+build/
+*.log
+__pycache__/
+*.pyc
+
+# 本地构建工具（体积大，不入库）
+android-sdk/
+jdk21/
+gradle/
+gradle-home/
+capacitor/
+
+# 编辑器 / 系统
+.DS_Store
+.idea/
+*.iml
+Thumbs.db
+
+# 本地资料索引（含本机绝对路径，非应用内容）
+dvd_index.json
+dvd_index.md

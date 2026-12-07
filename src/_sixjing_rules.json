@@ -1,0 +1,4322 @@
+{
+ "qOptions": {
+  "temperature": [
+   "手脚温热",
+   "手心脚心热",
+   "往来寒热",
+   "头热脚冷",
+   "上半身热下半身冷",
+   "手脚冰冷",
+   "全身怕冷"
+  ],
+  "pulse": [
+   "浮",
+   "沉",
+   "迟",
+   "数",
+   "滑",
+   "涩",
+   "弦",
+   "紧",
+   "细",
+   "微",
+   "弱",
+   "缓",
+   "不清楚",
+   "结",
+   "代"
+  ],
+  "thirst": [
+   "不渴",
+   "渴想喝冷水",
+   "渴想喝热水",
+   "渴但不想喝",
+   "口苦口干",
+   "消渴",
+   "大渴"
+  ],
+  "sweating": [
+   "不容易出汗",
+   "稍微活动就出汗",
+   "睡觉出汗",
+   "白天也出汗",
+   "但头汗出",
+   "手足汗出",
+   "大汗出"
+  ],
+  "pain": [
+   "不痛",
+   "头痛前额",
+   "头痛两侧",
+   "头痛后脑",
+   "胸胁胀痛",
+   "腹痛喜按",
+   "腹痛拒按",
+   "关节游走痛",
+   "身体痛骨节痛",
+   "心下痞满按之软",
+   "身痒皮肤痒",
+   "心下痞硬",
+   "腹胀满",
+   "身体麻木不仁",
+   "咽中异物感",
+   "胸痛心痛彻背",
+   "巅顶痛",
+   "心悸怔忡",
+   "头晕目眩",
+   "腰痛腰冷"
+  ],
+  "stool": [
+   "正常成形",
+   "便秘",
+   "稀拉肚子",
+   "先硬后稀",
+   "水样便",
+   "便脓血",
+   "下利清谷",
+   "大便色黑"
+  ],
+  "urine": [
+   "正常淡黄色",
+   "次数多量少",
+   "次数少颜色深",
+   "夜尿多",
+   "小便不利",
+   "小便黄赤",
+   "小便清长"
+  ],
+  "appetite": [
+   "正常三餐",
+   "没有胃口",
+   "特别能吃",
+   "饿但不想吃",
+   "想吃冷的",
+   "想吃热的",
+   "食不下",
+   "恶心呕吐"
+  ],
+  "sleep": [
+   "一觉到天亮",
+   "半夜1-3点醒",
+   "半夜3-5点醒",
+   "整夜睡不着",
+   "多梦易醒",
+   "嗜睡睡不够"
+  ],
+  "energy": [
+   "精力充沛",
+   "容易疲倦",
+   "但欲寐",
+   "烦躁不安",
+   "说话没力气",
+   "气上撞心"
+  ],
+  "menstrual": [
+   "没有此症状",
+   "月经正常",
+   "痛经量少色暗有块",
+   "月经量多色红",
+   "月经不调先后无定期",
+   "已绝经",
+   "性功能正常",
+   "性功能减退腰酸"
+  ],
+  "vomit_type": [
+   "恶心但不呕",
+   "干呕含吐涎沫",
+   "呕吐少量",
+   "呕吐剧烈",
+   "食入即吐",
+   "朝食暮吐暮食朝吐",
+   "噫气嗳气"
+  ]
+ },
+ "extSymptoms": {
+  "neck_stiff": "项背僵硬/项背强几几",
+  "nape_stiff": "项强如柔痉",
+  "chest_oppression": "胸闷/气短",
+  "epigastric_reverse_full": "心下逆满",
+  "epigastric_full_pain": "心下满微痛",
+  "epigastric_palpitation": "心下悸",
+  "umbilical_palpitation": "脐下悸",
+  "epigastric_hard_full": "心下硬满（无热）",
+  "epigastric_to_abdomen_hard": "心下至少腹硬满剧痛",
+  "chest_diaphragm_hard": "胸膈心下硬满（项强）",
+  "epigastric_press_pain": "心下按之痛（局限）",
+  "chest_hard_full": "胸中痞硬（气上冲咽）",
+  "epigastric_solid_full": "心下坚满（利反快）",
+  "epigastric_hard_solid": "心下痞坚（面色黧黑）",
+  "epigastric_pi": "心下痞（心中痞）",
+  "lesser_abdomen_acute": "少腹急结",
+  "lesser_abdomen_hard": "少腹硬满",
+  "lesser_abdomen_full": "少腹满",
+  "lesser_abdomen_pain": "少腹满痛/刺痛",
+  "lesser_abdomen_mass": "少腹癥块",
+  "lesser_abdomen_inner_urgent": "少腹里急",
+  "jaundice": "身黄（如橘子色）",
+  "jaundice_dark_forehead": "身黄额上黑",
+  "jaundice_dry_skin": "身黄皮肤枯燥",
+  "jaundice_abdominal_full": "身黄腹满",
+  "cough_wheeze": "咳喘/喉中水鸡声",
+  "wheeze_no_lie": "喘/咳不得卧",
+  "chest_full_no_lie": "胸满不能卧",
+  "chest_qi_block": "胸中气塞",
+  "chest_bi_dyspnea": "胸痹喘息咳唾短气",
+  "chest_no_lie": "胸痛不得卧",
+  "hypochondriac_qi_rise": "胁下气逆",
+  "heart_pi": "心中痞/胁下逆抢心",
+  "chest_bi_fluctuate": "胸痹缓急（时缓时急）",
+  "heart_pain_back": "心痛彻背背痛彻心",
+  "abdomen_cold_thunder": "腹中寒气雷鸣切痛",
+  "chest_heart_great_cold": "心胸中大寒痛",
+  "hypochondriac_partial_pain": "胁下偏痛",
+  "periumbilical_pain": "绕脐痛",
+  "abdomen_pain": "腹中痛（里急）",
+  "abdomen_colic": "腹痛阵作时止",
+  "abdomen_dull_pain": "腹中㽲痛",
+  "abdomen_full": "腹满",
+  "heart_abdomen_acute": "心腹胀满卒痛",
+  "liver_attachment": "胸胁痛（常欲蹈其胸）",
+  "vexing_heat": "心中懊憹/胸中窒闷",
+  "vexing_heat_pain": "心中懊憹热痛",
+  "short_breath": "短气",
+  "body_twitch": "身瞤动",
+  "back_aversion_cold": "背恶寒",
+  "cold_hands_feet": "手足寒",
+  "day_vex_night_calm": "昼日烦躁夜安静",
+  "face_red": "面赤（假热）",
+  "body_no_aversion_face_red": "身反不恶寒面赤",
+  "vexed_fright": "烦惊",
+  "delirium": "谵语/如狂",
+  "mania": "发狂/善忘",
+  "sad_want_cry": "喜悲伤欲哭",
+  "frequent_yawn": "数欠伸",
+  "pregnancy": "妊娠",
+  "postpartum": "产后",
+  "throat_pus_blood": "咽喉不利唾脓血",
+  "watery_diarrhea": "泄利不止",
+  "hematemesis": "吐血",
+  "hematochezia_after": "便血先便后血",
+  "hematochezia_before": "便血先血后便",
+  "skin_rough": "肌肤甲错",
+  "leukorrhea": "带下异常",
+  "vulva_cold": "阴中寒",
+  "vulva_ulcer": "阴中蚀疮",
+  "uterine_bleeding": "漏下不止",
+  "postpartum_bleeding": "半产后下血不止",
+  "chong_ren_deficiency": "冲任虚损",
+  "amenorrhea": "经水闭不利",
+  "uterine_hard": "脏坚癖不止",
+  "uterus_mass_history": "宿有癥病",
+  "lip_dry": "唇口干燥",
+  "menopause_diarrhea": "年五十所下利数十日",
+  "joint_noon_worse": "关节痛日晡所剧",
+  "all_joints_pain": "诸肢节疼痛",
+  "body_emaciated": "身体尫羸",
+  "joint_cant_bend": "关节痛不可屈伸",
+  "body_pain_cant_turn": "身体疼烦不能转侧",
+  "tugging_pain": "掣痛不得屈伸",
+  "blood_qi_stab": "血气刺痛",
+  "retained_fluid": "留饮（心下坚满利反快）",
+  "suspended_fluid": "悬饮（胸胁引痛）",
+  "phlegm_fluid": "支饮（膈间喘满痞坚）",
+  "phlegm_fluid_dizzy": "心下有支饮冒眩",
+  "yellow_sweat": "黄汗（脉浮汗出）",
+  "alarm_palpitation": "惊悸",
+  "heart_fire": "心火亢盛迫血",
+  "spleen_not_control": "脾不统血",
+  "qi_rush_throat": "气上冲咽不得息",
+  "cold_hernia": "寒疝绕脐痛",
+  "cold_hernia_abdomen": "寒疝腹痛胁痛里急",
+  "limb_numb": "手足不仁",
+  "edema": "身重浮肿"
+ },
+ "differentialChains": {
+  "sweat": [
+   "桂枝加葛根汤",
+   "葛根汤",
+   "桂枝汤",
+   "麻黄汤"
+  ],
+  "aversion": [
+   "大青龙汤",
+   "桂枝麻黄各半汤",
+   "葛根汤",
+   "麻黄汤"
+  ],
+  "pi": [
+   "半夏泻心汤",
+   "大黄黄连泻心汤",
+   "附子泻心汤",
+   "生姜泻心汤",
+   "甘草泻心汤",
+   "旋覆代赭汤"
+  ],
+  "cold_limbs": [
+   "四逆汤",
+   "通脉四逆汤",
+   "当归四逆汤",
+   "四逆散",
+   "乌梅丸"
+  ],
+  "jaundice": [
+   "茵陈蒿汤",
+   "栀子柏皮汤",
+   "麻黄连翘赤小豆汤",
+   "栀子大黄汤",
+   "大黄硝石汤",
+   "桂枝加黄芪汤"
+  ],
+  "abdomen": [
+   "小建中汤",
+   "黄芪建中汤",
+   "理中丸",
+   "当归芍药散",
+   "大承气汤",
+   "白头翁汤",
+   "大建中汤",
+   "大乌头煎",
+   "乌梅丸"
+  ],
+  "thirst": [
+   "五苓散",
+   "猪苓汤",
+   "白虎汤",
+   "白虎加人参汤",
+   "真武汤",
+   "小青龙汤",
+   "理中丸",
+   "肾气丸",
+   "栝蒌瞿麦丸"
+  ],
+  "insomnia": [
+   "黄连阿胶汤",
+   "栀子豉汤",
+   "酸枣仁汤",
+   "茯苓四逆汤",
+   "猪苓汤",
+   "炙甘草汤"
+  ],
+  "menstrual": [
+   "当归四逆汤",
+   "当归芍药散",
+   "胶艾汤",
+   "桂枝茯苓丸",
+   "温经汤",
+   "大黄䗪虫丸"
+  ],
+  "vomit": [
+   "大黄甘草汤",
+   "干姜黄芩黄连人参汤",
+   "大建中汤",
+   "茯苓泽泻汤",
+   "大半夏汤",
+   "吴茱萸汤",
+   "甘草泻心汤",
+   "旋覆代赭汤",
+   "黄芩加半夏生姜汤",
+   "小半夏汤",
+   "半夏泻心汤",
+   "干姜人参半夏丸"
+  ]
+ },
+ "rules": [
+  {
+   "name": "桂枝汤",
+   "meridian": "太阳",
+   "required": {
+    "temperature": [
+     1
+    ],
+    "sweating": [
+     2,
+     4
+    ],
+    "pulse": [
+     12
+    ]
+   },
+   "reference": {
+    "thirst": [
+     1
+    ],
+    "pain": [
+     1,
+     4
+    ],
+    "energy": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "有汗＋脉缓＝桂枝汤标志组合；与麻黄汤区别在有汗。"
+  },
+  {
+   "name": "桂枝加葛根汤",
+   "meridian": "太阳",
+   "required": {
+    "temperature": [
+     1
+    ],
+    "sweating": [
+     2,
+     4
+    ],
+    "pain": [
+     4
+    ]
+   },
+   "reference": {
+    "pulse": [
+     12
+    ],
+    "thirst": [
+     1
+    ],
+    "energy": [
+     2
+    ]
+   },
+   "extRequired": [
+    "neck_stiff"
+   ],
+   "extReference": [],
+   "differential": "桂枝汤证＋项背强几几 → 加葛根。"
+  },
+  {
+   "name": "桂枝加附子汤",
+   "meridian": "太阳",
+   "required": {
+    "sweating": [
+     4
+    ],
+    "pulse": [
+     10
+    ],
+    "temperature": [
+     6,
+     7
+    ]
+   },
+   "reference": {
+    "thirst": [
+     1
+    ],
+    "urine": [
+     5
+    ],
+    "energy": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "汗漏不止＋恶寒脉微 → 阳虚漏汗，加附子回阳固表。"
+  },
+  {
+   "name": "桂枝去芍药汤",
+   "meridian": "太阳",
+   "required": {
+    "temperature": [
+     1
+    ]
+   },
+   "reference": {
+    "pulse": [
+     4
+    ],
+    "energy": [
+     2
+    ]
+   },
+   "extRequired": [
+    "chest_oppression"
+   ],
+   "extReference": [],
+   "differential": "太阳病误下后胸满 → 去芍药之阴柔。"
+  },
+  {
+   "name": "桂枝去芍药加附子汤",
+   "meridian": "太阳",
+   "required": {
+    "temperature": [
+     6,
+     7
+    ]
+   },
+   "reference": {
+    "pulse": [
+     10
+    ],
+    "energy": [
+     2
+    ]
+   },
+   "extRequired": [
+    "chest_oppression"
+   ],
+   "extReference": [],
+   "differential": "去芍药汤证＋恶寒脉微 → 再加附子。"
+  },
+  {
+   "name": "桂枝新加汤",
+   "meridian": "太阳",
+   "required": {
+    "pain": [
+     9
+    ],
+    "pulse": [
+     2,
+     3
+    ]
+   },
+   "reference": {
+    "temperature": [
+     1
+    ],
+    "thirst": [
+     1
+    ],
+    "energy": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "发汗后身痛不减反重＋脉沉迟 → 气营两虚。"
+  },
+  {
+   "name": "桂枝麻黄各半汤",
+   "meridian": "太阳",
+   "required": {
+    "temperature": [
+     7
+    ],
+    "sweating": [
+     1
+    ],
+    "pain": [
+     11
+    ]
+   },
+   "reference": {
+    "pulse": [
+     1
+    ],
+    "energy": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "发热恶寒如疟＋身痒＋无汗 → 表郁轻证。"
+  },
+  {
+   "name": "桂枝二麻黄一汤",
+   "meridian": "太阳",
+   "required": {
+    "temperature": [
+     7
+    ],
+    "sweating": [
+     1,
+     2
+    ]
+   },
+   "reference": {
+    "pulse": [
+     1,
+     12
+    ],
+    "pain": [
+     11
+    ],
+    "energy": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "比各半汤更轻，寒热一日再发。"
+  },
+  {
+   "name": "桂枝二越婢一汤",
+   "meridian": "太阳",
+   "required": {
+    "temperature": [
+     7
+    ],
+    "sweating": [
+     1
+    ],
+    "thirst": [
+     2
+    ]
+   },
+   "reference": {
+    "pulse": [
+     1,
+     12
+    ],
+    "pain": [
+     1
+    ],
+    "energy": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "表郁轻证＋微有内热 → 小发汗兼清里。"
+  },
+  {
+   "name": "麻黄汤",
+   "meridian": "太阳",
+   "required": {
+    "temperature": [
+     7
+    ],
+    "sweating": [
+     1
+    ],
+    "pulse": [
+     1,
+     8
+    ]
+   },
+   "reference": {
+    "thirst": [
+     1
+    ],
+    "pain": [
+     2,
+     3,
+     4,
+     9
+    ],
+    "energy": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [
+    "cough_wheeze"
+   ],
+   "differential": "无汗＋恶寒＋脉浮紧，三者缺一不可；兼气喘者加杏仁（麻黄汤本治喘家）。"
+  },
+  {
+   "name": "葛根汤",
+   "meridian": "太阳",
+   "required": {
+    "temperature": [
+     7
+    ],
+    "sweating": [
+     1
+    ],
+    "pain": [
+     4
+    ]
+   },
+   "reference": {
+    "pulse": [
+     1,
+     8
+    ],
+    "thirst": [
+     1
+    ],
+    "energy": [
+     2
+    ]
+   },
+   "extRequired": [
+    "neck_stiff"
+   ],
+   "extReference": [],
+   "differential": "麻黄汤证＋项背强 → 加葛根；与桂枝加葛根汤区别在无汗。"
+  },
+  {
+   "name": "大青龙汤",
+   "meridian": "太阳",
+   "required": {
+    "temperature": [
+     7
+    ],
+    "sweating": [
+     1
+    ],
+    "energy": [
+     4
+    ]
+   },
+   "reference": {
+    "pulse": [
+     1,
+     8
+    ],
+    "pain": [
+     9
+    ],
+    "thirst": [
+     1,
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "麻黄汤证＋烦躁 → 内有郁热，石膏清之。脉微弱汗出恶风者禁用。"
+  },
+  {
+   "name": "小青龙汤",
+   "meridian": "太阳",
+   "required": {
+    "temperature": [
+     7
+    ],
+    "sweating": [
+     1
+    ],
+    "thirst": [
+     1,
+     3
+    ]
+   },
+   "reference": {
+    "pain": [
+     5
+    ],
+    "urine": [
+     5
+    ],
+    "stool": [
+     3
+    ],
+    "energy": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "外寒内饮 → 不渴或喜热饮＋清稀痰＋咳喘。若渴者去半夏加栝蒌根。"
+  },
+  {
+   "name": "麻杏石甘汤",
+   "meridian": "太阳",
+   "required": {
+    "temperature": [
+     1
+    ],
+    "sweating": [
+     2,
+     5
+    ],
+    "thirst": [
+     2
+    ]
+   },
+   "reference": {
+    "pulse": [
+     4,
+     5
+    ]
+   },
+   "extRequired": [
+    "cough_wheeze"
+   ],
+   "extReference": [],
+   "differential": "汗出而喘＋身热＋渴 → 热壅于肺。"
+  },
+  {
+   "name": "葛根芩连汤",
+   "meridian": "太阳",
+   "required": {
+    "temperature": [
+     1
+    ],
+    "stool": [
+     3,
+     5
+    ],
+    "sweating": [
+     2
+    ]
+   },
+   "reference": {
+    "pulse": [
+     4,
+     5
+    ],
+    "thirst": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "身热下利＋脉数 → 热迫大肠。"
+  },
+  {
+   "name": "桂枝甘草汤",
+   "meridian": "太阳",
+   "required": {
+    "pain": [
+     18
+    ],
+    "energy": [
+     2
+    ]
+   },
+   "reference": {},
+   "extRequired": [],
+   "extReference": [],
+   "differential": "发汗过多后心悸欲按 → 心阳虚。"
+  },
+  {
+   "name": "桂枝加桂汤",
+   "meridian": "太阳",
+   "required": {
+    "energy": [
+     6
+    ],
+    "pain": [
+     18
+    ]
+   },
+   "reference": {},
+   "extRequired": [],
+   "extReference": [],
+   "differential": "气从少腹上冲 → 奔豚。"
+  },
+  {
+   "name": "苓桂术甘汤",
+   "meridian": "太阳",
+   "required": {
+    "pain": [
+     19
+    ]
+   },
+   "reference": {
+    "urine": [
+     5
+    ],
+    "energy": [
+     2
+    ]
+   },
+   "extRequired": [
+    "epigastric_reverse_full"
+   ],
+   "extReference": [],
+   "differential": "心下逆满＋起则头眩 → 水饮上犯。"
+  },
+  {
+   "name": "苓桂枣甘汤",
+   "meridian": "太阳",
+   "required": {
+    "energy": [
+     6
+    ]
+   },
+   "reference": {},
+   "extRequired": [
+    "umbilical_palpitation"
+   ],
+   "extReference": [],
+   "differential": "脐下悸动 → 欲作奔豚，水停下焦。"
+  },
+  {
+   "name": "茯苓甘草汤",
+   "meridian": "太阳",
+   "required": {
+    "thirst": [
+     1
+    ]
+   },
+   "reference": {
+    "urine": [
+     5
+    ],
+    "appetite": [
+     2
+    ]
+   },
+   "extRequired": [
+    "epigastric_palpitation"
+   ],
+   "extReference": [],
+   "differential": "心下悸＋不渴 → 水停中焦，与五苓散鉴别。"
+  },
+  {
+   "name": "桂枝去桂加茯苓白术汤",
+   "meridian": "太阳",
+   "required": {
+    "urine": [
+     5
+    ]
+   },
+   "reference": {
+    "sweating": [
+     1
+    ],
+    "temperature": [
+     1
+    ],
+    "pain": [
+     4
+    ]
+   },
+   "extRequired": [
+    "epigastric_full_pain"
+   ],
+   "extReference": [],
+   "differential": "头项强痛＋心下满＋小便不利 → 水气内停。"
+  },
+  {
+   "name": "厚朴生姜半夏甘草人参汤",
+   "meridian": "太阳",
+   "required": {
+    "pain": [
+     13
+    ],
+    "energy": [
+     2
+    ]
+   },
+   "reference": {
+    "appetite": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "发汗后腹胀满 → 脾虚气滞，虚中夹实。"
+  },
+  {
+   "name": "小建中汤",
+   "meridian": "太阳",
+   "required": {
+    "pain": [
+     6,
+     18
+    ],
+    "pulse": [
+     9,
+     11
+    ]
+   },
+   "reference": {
+    "energy": [
+     2
+    ],
+    "sleep": [
+     5
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "腹中急痛喜按＋心悸＋脉细 → 中焦虚寒。"
+  },
+  {
+   "name": "黄芪建中汤",
+   "meridian": "太阳",
+   "required": {
+    "pain": [
+     6
+    ],
+    "temperature": [
+     6,
+     7
+    ],
+    "sweating": [
+     2,
+     4
+    ]
+   },
+   "reference": {
+    "pulse": [
+     9,
+     11
+    ],
+    "energy": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "小建中汤证＋自汗恶寒更甚 → 气虚偏重。"
+  },
+  {
+   "name": "内补当归建中汤",
+   "meridian": "太阳",
+   "required": {
+    "pain": [
+     6
+    ],
+    "menstrual": [
+     3
+    ]
+   },
+   "reference": {
+    "temperature": [
+     7
+    ],
+    "energy": [
+     2,
+     5
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "小建中汤证＋月经量少色暗 → 产后血虚。"
+  },
+  {
+   "name": "栀子豉汤",
+   "meridian": "太阳",
+   "required": {
+    "sleep": [
+     4
+    ],
+    "energy": [
+     4
+    ]
+   },
+   "reference": {
+    "temperature": [
+     1
+    ]
+   },
+   "extRequired": [],
+   "extReference": [
+    "vexing_heat"
+   ],
+   "differential": "虚烦不得眠＋反复颠倒＋心中懊憹 → 热扰胸膈。"
+  },
+  {
+   "name": "栀子生姜豉汤",
+   "meridian": "太阳",
+   "required": {
+    "sleep": [
+     4
+    ],
+    "energy": [
+     4
+    ],
+    "vomit_type": [
+     3
+    ]
+   },
+   "reference": {},
+   "extRequired": [],
+   "extReference": [],
+   "differential": "栀子豉汤证＋呕 → 加生姜和胃止呕。"
+  },
+  {
+   "name": "栀子干姜汤",
+   "meridian": "太阳",
+   "required": {
+    "temperature": [
+     1
+    ],
+    "stool": [
+     3
+    ]
+   },
+   "reference": {
+    "energy": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [
+    "chest_oppression"
+   ],
+   "differential": "身热＋大便溏 → 上热下寒。"
+  },
+  {
+   "name": "栀子厚朴汤",
+   "meridian": "太阳",
+   "required": {
+    "energy": [
+     4
+    ],
+    "pain": [
+     13
+    ]
+   },
+   "reference": {
+    "temperature": [
+     1
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "心烦＋腹满 → 热壅气滞。"
+  },
+  {
+   "name": "栀子柏皮汤",
+   "meridian": "太阳",
+   "required": {
+    "temperature": [
+     1
+    ]
+   },
+   "reference": {
+    "urine": [
+     6
+    ]
+   },
+   "extRequired": [
+    "jaundice"
+   ],
+   "extReference": [],
+   "differential": "身黄＋发热 → 湿热发黄偏于热。"
+  },
+  {
+   "name": "麻黄连翘赤小豆汤",
+   "meridian": "太阳",
+   "required": {
+    "sweating": [
+     1
+    ]
+   },
+   "reference": {
+    "temperature": [
+     1
+    ],
+    "urine": [
+     6
+    ],
+    "stool": [
+     3
+    ]
+   },
+   "extRequired": [
+    "jaundice"
+   ],
+   "extReference": [],
+   "differential": "身黄＋无汗＋表证 → 湿热发黄偏于表。"
+  },
+  {
+   "name": "茯苓四逆汤",
+   "meridian": "太阳",
+   "required": {
+    "temperature": [
+     6,
+     7
+    ],
+    "energy": [
+     4
+    ],
+    "pulse": [
+     10
+    ]
+   },
+   "reference": {
+    "thirst": [
+     3,
+     1
+    ],
+    "sleep": [
+     4
+    ],
+    "energy": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "恶寒脉微＋烦躁 → 阴阳两虚。"
+  },
+  {
+   "name": "干姜附子汤",
+   "meridian": "太阳",
+   "required": {
+    "temperature": [
+     6,
+     7
+    ]
+   },
+   "reference": {
+    "pulse": [
+     10
+    ],
+    "energy": [
+     4
+    ]
+   },
+   "extRequired": [
+    "day_vex_night_calm"
+   ],
+   "extReference": [],
+   "differential": "昼烦夜静＋脉微 → 阳气暴虚。"
+  },
+  {
+   "name": "炙甘草汤",
+   "meridian": "太阳",
+   "required": {
+    "pulse": [
+     14,
+     15
+    ],
+    "pain": [
+     18
+    ]
+   },
+   "reference": {
+    "energy": [
+     2
+    ],
+    "temperature": [
+     1,
+     2
+    ],
+    "thirst": [
+     2
+    ],
+    "sleep": [
+     4
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "脉结代＋心动悸 → 阴阳两虚，通阳复脉。与加减法（小建中→炙甘草）衔接。"
+  },
+  {
+   "name": "五苓散",
+   "meridian": "太阳",
+   "required": {
+    "thirst": [
+     2
+    ],
+    "urine": [
+     5
+    ]
+   },
+   "reference": {
+    "pulse": [
+     1
+    ],
+    "temperature": [
+     1
+    ],
+    "stool": [
+     3
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "口渴＋水入则吐＋小便不利 → 膀胱气化不行。"
+  },
+  {
+   "name": "猪苓汤",
+   "meridian": "太阳",
+   "required": {
+    "thirst": [
+     2
+    ],
+    "urine": [
+     5,
+     6
+    ]
+   },
+   "reference": {
+    "sleep": [
+     4
+    ],
+    "pulse": [
+     9
+    ],
+    "temperature": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "渴而不呕＋小便不利＋心烦不寐 → 阴虚水热互结。"
+  },
+  {
+   "name": "桃核承气汤",
+   "meridian": "太阳",
+   "required": {
+    "menstrual": [
+     3
+    ]
+   },
+   "reference": {
+    "energy": [
+     4
+    ],
+    "stool": [
+     2
+    ]
+   },
+   "extRequired": [
+    "lesser_abdomen_acute"
+   ],
+   "extReference": [],
+   "differential": "少腹急结＋如狂＋经血色暗 → 蓄血轻证。"
+  },
+  {
+   "name": "抵当汤",
+   "meridian": "太阳",
+   "required": {
+    "stool": [
+     8
+    ]
+   },
+   "reference": {
+    "pulse": [
+     6
+    ],
+    "menstrual": [
+     3
+    ],
+    "energy": [
+     4
+    ]
+   },
+   "extRequired": [
+    "lesser_abdomen_hard"
+   ],
+   "extReference": [],
+   "differential": "少腹硬满＋发狂/善忘＋大便黑 → 蓄血重证。"
+  },
+  {
+   "name": "抵当丸",
+   "meridian": "太阳",
+   "required": {
+    "pulse": [
+     6
+    ]
+   },
+   "reference": {
+    "menstrual": [
+     3
+    ],
+    "energy": [
+     2
+    ]
+   },
+   "extRequired": [
+    "lesser_abdomen_full"
+   ],
+   "extReference": [],
+   "differential": "少腹满但不如抵当汤急重 → 蓄血缓证。"
+  },
+  {
+   "name": "大陷胸汤",
+   "meridian": "太阳",
+   "required": {
+    "stool": [
+     2
+    ]
+   },
+   "reference": {
+    "pulse": [
+     2,
+     8
+    ],
+    "thirst": [
+     2
+    ],
+    "temperature": [
+     1
+    ]
+   },
+   "extRequired": [
+    "epigastric_to_abdomen_hard"
+   ],
+   "extReference": [],
+   "differential": "从心下至少腹硬满而痛不可近 → 大结胸。"
+  },
+  {
+   "name": "大陷胸丸",
+   "meridian": "太阳",
+   "required": {},
+   "reference": {
+    "temperature": [
+     1
+    ],
+    "stool": [
+     2
+    ]
+   },
+   "extRequired": [
+    "chest_diaphragm_hard",
+    "nape_stiff"
+   ],
+   "extReference": [],
+   "differential": "结胸偏于上 → 项强如柔痉。"
+  },
+  {
+   "name": "小陷胸汤",
+   "meridian": "太阳",
+   "required": {
+    "pulse": [
+     5
+    ]
+   },
+   "reference": {
+    "temperature": [
+     1
+    ]
+   },
+   "extRequired": [
+    "epigastric_press_pain"
+   ],
+   "extReference": [],
+   "differential": "心下按之痛（非硬满）＋脉浮滑 → 小结胸。"
+  },
+  {
+   "name": "三物小白散",
+   "meridian": "太阳",
+   "required": {
+    "temperature": [
+     7
+    ]
+   },
+   "reference": {
+    "pulse": [
+     2,
+     3
+    ],
+    "thirst": [
+     1
+    ],
+    "stool": [
+     2
+    ]
+   },
+   "extRequired": [
+    "epigastric_hard_full"
+   ],
+   "extReference": [],
+   "differential": "心下硬满＋不发热不渴 → 寒实结胸。"
+  },
+  {
+   "name": "半夏泻心汤",
+   "meridian": "太阳",
+   "required": {
+    "pain": [
+     10
+    ],
+    "stool": [
+     3
+    ],
+    "vomit_type": [
+     3
+    ]
+   },
+   "reference": {
+    "pulse": [
+     12
+    ],
+    "energy": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "心下痞满按之不痛＋肠鸣下利 → 寒热错杂痞。"
+  },
+  {
+   "name": "大黄黄连泻心汤",
+   "meridian": "太阳",
+   "required": {
+    "pain": [
+     10
+    ],
+    "pulse": [
+     1
+    ]
+   },
+   "reference": {
+    "thirst": [
+     2
+    ],
+    "energy": [
+     4
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "心下痞＋按之濡＋脉关上浮 → 纯热痞。"
+  },
+  {
+   "name": "附子泻心汤",
+   "meridian": "太阳",
+   "required": {
+    "pain": [
+     10
+    ],
+    "temperature": [
+     7
+    ],
+    "sweating": [
+     2,
+     4
+    ]
+   },
+   "reference": {},
+   "extRequired": [],
+   "extReference": [],
+   "differential": "心下痞＋恶寒汗出 → 热痞兼表阳虚。"
+  },
+  {
+   "name": "生姜泻心汤",
+   "meridian": "太阳",
+   "required": {
+    "pain": [
+     12
+    ],
+    "vomit_type": [
+     7
+    ]
+   },
+   "reference": {
+    "stool": [
+     3
+    ],
+    "energy": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "痞硬＋干噫食臭＋雷鸣下利 → 水热互结。"
+  },
+  {
+   "name": "甘草泻心汤",
+   "meridian": "太阳",
+   "required": {
+    "pain": [
+     12
+    ],
+    "stool": [
+     3
+    ],
+    "vomit_type": [
+     2
+    ]
+   },
+   "reference": {
+    "appetite": [
+     8,
+     2
+    ],
+    "energy": [
+     4
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "痞硬＋下利极重＋干呕心烦 → 胃虚痞利俱甚。"
+  },
+  {
+   "name": "旋覆代赭汤",
+   "meridian": "太阳",
+   "required": {
+    "pain": [
+     12
+    ],
+    "vomit_type": [
+     7
+    ]
+   },
+   "reference": {},
+   "extRequired": [],
+   "extReference": [],
+   "differential": "痞硬＋噫气不除＋不以下利为主 → 胃虚痰阻气逆。"
+  },
+  {
+   "name": "小柴胡汤",
+   "meridian": "少阳",
+   "required": {
+    "temperature": [
+     3
+    ],
+    "pain": [
+     5
+    ],
+    "thirst": [
+     5
+    ]
+   },
+   "reference": {
+    "sleep": [
+     2,
+     3
+    ],
+    "appetite": [
+     2
+    ],
+    "energy": [
+     4
+    ],
+    "urine": [
+     2
+    ],
+    "vomit_type": [
+     3
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "往来寒热＋胸胁苦满＋口苦目眩 → 少阳提纲。"
+  },
+  {
+   "name": "大柴胡汤",
+   "meridian": "少阳",
+   "required": {
+    "pain": [
+     5,
+     7
+    ],
+    "thirst": [
+     5
+    ]
+   },
+   "reference": {
+    "stool": [
+     2,
+     3
+    ],
+    "energy": [
+     4
+    ],
+    "pulse": [
+     7
+    ],
+    "vomit_type": [
+     3,
+     4
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "少阳证＋心下急痛＋便秘 → 少阳阳明合病。"
+  },
+  {
+   "name": "柴胡桂枝汤",
+   "meridian": "少阳",
+   "required": {
+    "temperature": [
+     3
+    ],
+    "pain": [
+     5,
+     8,
+     9
+    ]
+   },
+   "reference": {
+    "temperature": [
+     7
+    ],
+    "sweating": [
+     2
+    ],
+    "energy": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "发热微恶寒＋支节烦痛＋微呕 → 太阳少阳并病。"
+  },
+  {
+   "name": "柴胡加芒硝汤",
+   "meridian": "少阳",
+   "required": {
+    "temperature": [
+     3
+    ],
+    "stool": [
+     2
+    ]
+   },
+   "reference": {
+    "pain": [
+     5
+    ],
+    "thirst": [
+     5
+    ],
+    "temperature": [
+     1
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "小柴胡证＋潮热不大便 → 少阳兼阳明燥实（正气偏虚）。"
+  },
+  {
+   "name": "柴胡加龙骨牡蛎汤",
+   "meridian": "少阳",
+   "required": {
+    "pain": [
+     5
+    ],
+    "energy": [
+     4
+    ]
+   },
+   "reference": {
+    "sleep": [
+     4
+    ],
+    "urine": [
+     5
+    ],
+    "temperature": [
+     1
+    ]
+   },
+   "extRequired": [],
+   "extReference": [
+    "vexed_fright"
+   ],
+   "differential": "胸满烦惊＋小便不利＋谵语 → 少阳枢机不利＋水饮。"
+  },
+  {
+   "name": "柴胡桂枝干姜汤",
+   "meridian": "少阳",
+   "required": {
+    "temperature": [
+     3
+    ],
+    "thirst": [
+     1
+    ]
+   },
+   "reference": {
+    "pain": [
+     5
+    ],
+    "energy": [
+     2
+    ],
+    "urine": [
+     5
+    ]
+   },
+   "extRequired": [],
+   "extReference": [
+    "nape_stiff"
+   ],
+   "differential": "往来寒热＋心烦＋不渴＋头汗 → 少阳兼水饮内结。"
+  },
+  {
+   "name": "白虎汤",
+   "meridian": "阳明",
+   "required": {
+    "temperature": [
+     1
+    ],
+    "thirst": [
+     7
+    ],
+    "sweating": [
+     7
+    ]
+   },
+   "reference": {
+    "pulse": [
+     4,
+     5
+    ],
+    "energy": [
+     4
+    ],
+    "pain": [
+     1
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "大热＋大渴＋大汗＋脉洪大 → 四大症俱。"
+  },
+  {
+   "name": "白虎加人参汤",
+   "meridian": "阳明",
+   "required": {
+    "temperature": [
+     1
+    ],
+    "thirst": [
+     7
+    ],
+    "energy": [
+     2
+    ]
+   },
+   "reference": {
+    "sweating": [
+     7
+    ],
+    "pulse": [
+     4,
+     5
+    ],
+    "energy": [
+     5
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "白虎汤证＋大烦渴不解＋背微恶寒 → 津气两伤。"
+  },
+  {
+   "name": "调胃承气汤",
+   "meridian": "阳明",
+   "required": {
+    "stool": [
+     2
+    ],
+    "temperature": [
+     1
+    ],
+    "energy": [
+     4
+    ]
+   },
+   "reference": {
+    "thirst": [
+     2
+    ],
+    "pulse": [
+     4
+    ],
+    "pain": [
+     7
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "便秘＋蒸蒸发热＋谵语 → 燥实为主，无大满大痛。"
+  },
+  {
+   "name": "小承气汤",
+   "meridian": "阳明",
+   "required": {
+    "stool": [
+     2
+    ],
+    "pain": [
+     7
+    ]
+   },
+   "reference": {
+    "temperature": [
+     1
+    ],
+    "energy": [
+     4
+    ],
+    "pulse": [
+     4,
+     5
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "便秘＋腹大满不通 → 满为主，热次之。"
+  },
+  {
+   "name": "大承气汤",
+   "meridian": "阳明",
+   "required": {
+    "stool": [
+     2
+    ],
+    "temperature": [
+     1
+    ]
+   },
+   "reference": {
+    "energy": [
+     4
+    ],
+    "pulse": [
+     2,
+     4
+    ],
+    "pain": [
+     13
+    ],
+    "thirst": [
+     2
+    ]
+   },
+   "extRequired": [
+    "periumbilical_pain"
+   ],
+   "extReference": [],
+   "differential": "痞满燥实坚俱备 → 绕脐痛＋潮热谵语＋手足濈然汗出。"
+  },
+  {
+   "name": "麻子仁丸",
+   "meridian": "阳明",
+   "required": {
+    "stool": [
+     2
+    ],
+    "pain": [
+     6
+    ]
+   },
+   "reference": {
+    "temperature": [
+     1,
+     7
+    ],
+    "pulse": [
+     6
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "大便干结＋小便数 → 脾约（津液不足非实热）。"
+  },
+  {
+   "name": "蜜煎导猪胆汁导",
+   "meridian": "阳明",
+   "required": {
+    "stool": [
+     2
+    ],
+    "sweating": [
+     2,
+     4,
+     7
+    ]
+   },
+   "reference": {},
+   "extRequired": [],
+   "extReference": [],
+   "differential": "汗出多＋便秘＋硬便欲解不得（津液内竭）→ 导法外治（蜜煎导/猪胆汁导），不可攻下。"
+  },
+  {
+   "name": "茵陈蒿汤",
+   "meridian": "阳明",
+   "required": {
+    "urine": [
+     6
+    ]
+   },
+   "reference": {
+    "temperature": [
+     1
+    ],
+    "thirst": [
+     2
+    ],
+    "pain": [
+     13
+    ],
+    "stool": [
+     2
+    ]
+   },
+   "extRequired": [
+    "jaundice"
+   ],
+   "extReference": [],
+   "differential": "身黄鲜明＋腹满＋小便不利 → 湿热并重。"
+  },
+  {
+   "name": "栀子大黄汤",
+   "meridian": "阳明",
+   "required": {
+    "appetite": [
+     5
+    ]
+   },
+   "reference": {
+    "temperature": [
+     1
+    ],
+    "energy": [
+     4
+    ],
+    "urine": [
+     6
+    ]
+   },
+   "extRequired": [
+    "jaundice",
+    "vexing_heat_pain"
+   ],
+   "extReference": [],
+   "differential": "身黄＋心中懊憹或热痛 → 热重于湿，偏于心下。"
+  },
+  {
+   "name": "硝石矾石散",
+   "meridian": "阳明",
+   "required": {
+    "temperature": [
+     1
+    ]
+   },
+   "reference": {
+    "urine": [
+     6
+    ],
+    "menstrual": [
+     3,
+     4
+    ]
+   },
+   "extRequired": [
+    "jaundice_dark_forehead"
+   ],
+   "extReference": [],
+   "differential": "黄疸久久不退＋额上黑 → 女劳疸（肾虚夹瘀）。"
+  },
+  {
+   "name": "猪膏发煎",
+   "meridian": "阳明",
+   "required": {},
+   "reference": {},
+   "extRequired": [],
+   "extReference": [
+    "jaundice_dry_skin"
+   ],
+   "differential": "黄疸久久＋肌肤枯燥 → 燥结发黄。"
+  },
+  {
+   "name": "大黄硝石汤",
+   "meridian": "阳明",
+   "required": {
+    "urine": [
+     6
+    ]
+   },
+   "reference": {
+    "temperature": [
+     1
+    ],
+    "stool": [
+     2
+    ],
+    "thirst": [
+     2
+    ]
+   },
+   "extRequired": [
+    "jaundice_abdominal_full"
+   ],
+   "extReference": [],
+   "differential": "黄疸腹满小便赤 → 湿热壅盛，里实重症。"
+  },
+  {
+   "name": "理中丸",
+   "meridian": "太阴",
+   "required": {
+    "temperature": [
+     6,
+     7
+    ],
+    "stool": [
+     3,
+     7
+    ],
+    "appetite": [
+     2,
+     7
+    ]
+   },
+   "reference": {
+    "pulse": [
+     10,
+     3
+    ],
+    "thirst": [
+     3,
+     1
+    ],
+    "pain": [
+     6
+    ],
+    "energy": [
+     2,
+     5
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "腹满而吐＋食不下＋自利不渴 → 太阴虚寒提纲。"
+  },
+  {
+   "name": "桂枝加芍药汤",
+   "meridian": "太阴",
+   "required": {
+    "pain": [
+     6
+    ],
+    "temperature": [
+     1
+    ]
+   },
+   "reference": {
+    "pulse": [
+     12
+    ],
+    "energy": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "太阳误下后腹满时痛（非太阴本证）→ 气滞不和。"
+  },
+  {
+   "name": "桂枝加大黄汤",
+   "meridian": "太阴",
+   "required": {
+    "pain": [
+     7
+    ],
+    "stool": [
+     2
+    ]
+   },
+   "reference": {
+    "temperature": [
+     1
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "桂枝加衣汤证＋大实痛 → 兼有实邪。"
+  },
+  {
+   "name": "四逆汤",
+   "meridian": "少阴",
+   "required": {
+    "temperature": [
+     6
+    ],
+    "pulse": [
+     10
+    ],
+    "energy": [
+     3
+    ]
+   },
+   "reference": {
+    "thirst": [
+     1,
+     3
+    ],
+    "stool": [
+     7
+    ],
+    "urine": [
+     7
+    ],
+    "pain": [
+     9
+    ],
+    "appetite": [
+     7
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "四肢厥逆＋脉微欲绝＋但欲寐 → 回阳救逆第一方。"
+  },
+  {
+   "name": "通脉四逆汤",
+   "meridian": "少阴",
+   "required": {
+    "pulse": [
+     10
+    ],
+    "stool": [
+     7
+    ]
+   },
+   "reference": {
+    "temperature": [
+     6
+    ],
+    "energy": [
+     3
+    ]
+   },
+   "extRequired": [
+    "body_no_aversion_face_red"
+   ],
+   "extReference": [],
+   "differential": "下利清谷不止＋脉微欲绝＋身反不恶寒 → 阴盛格阳重证。"
+  },
+  {
+   "name": "白通汤",
+   "meridian": "少阴",
+   "required": {
+    "pulse": [
+     10
+    ],
+    "stool": [
+     7,
+     3
+    ],
+    "temperature": [
+     6
+    ]
+   },
+   "reference": {
+    "energy": [
+     3
+    ],
+    "pain": [
+     9
+    ]
+   },
+   "extRequired": [],
+   "extReference": [
+    "face_red"
+   ],
+   "differential": "下利＋脉微＋厥逆 → 阴盛戴阳（面赤）。"
+  },
+  {
+   "name": "白通加猪胆汁汤",
+   "meridian": "少阴",
+   "required": {
+    "pulse": [
+     10
+    ],
+    "stool": [
+     7
+    ],
+    "energy": [
+     4
+    ]
+   },
+   "reference": {
+    "temperature": [
+     6
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "白通汤证＋利不止厥逆无脉＋干呕烦 → 阴阳格拒。"
+  },
+  {
+   "name": "附子汤",
+   "meridian": "少阴",
+   "required": {
+    "temperature": [
+     6,
+     7
+    ],
+    "pain": [
+     9
+    ]
+   },
+   "reference": {
+    "pulse": [
+     10,
+     2
+    ],
+    "energy": [
+     3
+    ]
+   },
+   "extRequired": [],
+   "extReference": [
+    "back_aversion_cold",
+    "cold_hands_feet"
+   ],
+   "differential": "身体骨节疼痛＋手足寒＋脉沉 → 少阴寒湿身痛。"
+  },
+  {
+   "name": "真武汤",
+   "meridian": "少阴",
+   "required": {
+    "temperature": [
+     6,
+     7
+    ],
+    "urine": [
+     5,
+     2
+    ],
+    "pain": [
+     19
+    ]
+   },
+   "reference": {
+    "pulse": [
+     10
+    ],
+    "pain": [
+     6
+    ],
+    "sweating": [
+     2
+    ],
+    "stool": [
+     3
+    ],
+    "energy": [
+     2,
+     3
+    ]
+   },
+   "extRequired": [],
+   "extReference": [
+    "body_twitch"
+   ],
+   "differential": "少阴阳虚水泛。太阳变证以身瞤动为主，少阴本证以腹痛下利为辨；临证见必选三项即主方，兼症随证加减。"
+  },
+  {
+   "name": "麻黄附子细辛汤",
+   "meridian": "少阴",
+   "required": {
+    "temperature": [
+     7
+    ],
+    "pulse": [
+     10,
+     2
+    ],
+    "sweating": [
+     1
+    ]
+   },
+   "reference": {
+    "energy": [
+     3
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "发热＋脉沉＋但欲寐 → 少阴兼表（太少两感）。"
+  },
+  {
+   "name": "麻黄附子甘草汤",
+   "meridian": "少阴",
+   "required": {
+    "temperature": [
+     7
+    ],
+    "pulse": [
+     10
+    ],
+    "sweating": [
+     1
+    ],
+    "energy": [
+     3
+    ]
+   },
+   "reference": {},
+   "extRequired": [],
+   "extReference": [],
+   "differential": "比麻附辛更缓 → 少阴兼表微证。"
+  },
+  {
+   "name": "桃花汤",
+   "meridian": "少阴",
+   "required": {
+    "stool": [
+     6
+    ],
+    "pain": [
+     6
+    ]
+   },
+   "reference": {
+    "temperature": [
+     6
+    ],
+    "energy": [
+     2
+    ],
+    "pulse": [
+     9
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "下利便脓血色暗不鲜＋腹痛喜按 → 虚寒滑脱。与白头翁汤区别：此寒证。"
+  },
+  {
+   "name": "黄连阿胶汤",
+   "meridian": "少阴",
+   "required": {
+    "sleep": [
+     4
+    ],
+    "temperature": [
+     2
+    ],
+    "pulse": [
+     9,
+     4
+    ]
+   },
+   "reference": {
+    "energy": [
+     4
+    ],
+    "thirst": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "心中烦不得卧＋手足心热＋脉细数 → 阴虚火旺。与四逆汤区别：此为阴虚。"
+  },
+  {
+   "name": "猪苓汤",
+   "meridian": "少阴",
+   "required": {
+    "thirst": [
+     2
+    ],
+    "urine": [
+     5
+    ]
+   },
+   "reference": {
+    "sleep": [
+     4
+    ],
+    "pulse": [
+     9
+    ],
+    "temperature": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "渴＋小便不利＋心烦不寐 → 阴虚水热互结。"
+  },
+  {
+   "name": "四逆散",
+   "meridian": "少阴",
+   "required": {
+    "temperature": [
+     6
+    ],
+    "pain": [
+     5,
+     6
+    ]
+   },
+   "reference": {
+    "pulse": [
+     7
+    ],
+    "energy": [
+     4
+    ],
+    "stool": [
+     3,
+     5
+    ],
+    "vomit_type": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "四逆（手足不温非厥逆）＋胸胁脘腹痛＋脉弦 → 阳郁气滞。与四逆汤区别：此为气郁非阳虚，脉弦非脉微。"
+  },
+  {
+   "name": "乌梅丸",
+   "meridian": "厥阴",
+   "required": {
+    "temperature": [
+     4
+    ]
+   },
+   "reference": {
+    "appetite": [
+     4
+    ],
+    "thirst": [
+     5
+    ],
+    "stool": [
+     3,
+     7
+    ],
+    "temperature": [
+     6,
+     7
+    ]
+   },
+   "extRequired": [
+    "abdomen_colic"
+   ],
+   "extReference": [],
+   "differential": "腹痛阵发＋呕吐蛔虫/上热下寒 → 蛔厥/久利。"
+  },
+  {
+   "name": "干姜黄芩黄连人参汤",
+   "meridian": "厥阴",
+   "required": {
+    "temperature": [
+     4
+    ],
+    "vomit_type": [
+     5
+    ]
+   },
+   "reference": {
+    "stool": [
+     3
+    ],
+    "thirst": [
+     5
+    ],
+    "energy": [
+     4
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "食入口即吐＋下利 → 上热下寒，寒格。"
+  },
+  {
+   "name": "麻黄升麻汤",
+   "meridian": "厥阴",
+   "required": {
+    "temperature": [
+     4
+    ]
+   },
+   "reference": {
+    "stool": [
+     3
+    ],
+    "urine": [
+     5
+    ],
+    "temperature": [
+     1,
+     7
+    ]
+   },
+   "extRequired": [],
+   "extReference": [
+    "throat_pus_blood",
+    "watery_diarrhea"
+   ],
+   "differential": "咽喉不利唾脓血＋泄利不止＋手足厥逆 → 上热下寒最甚。"
+  },
+  {
+   "name": "当归四逆汤",
+   "meridian": "厥阴",
+   "required": {
+    "temperature": [
+     6
+    ],
+    "pulse": [
+     9
+    ]
+   },
+   "reference": {
+    "pain": [
+     8
+    ],
+    "menstrual": [
+     3
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "手足厥寒＋脉细欲绝 → 血虚寒凝，不同于四逆汤的阳衰。"
+  },
+  {
+   "name": "当归四逆加吴茱萸生姜汤",
+   "meridian": "厥阴",
+   "required": {
+    "temperature": [
+     6
+    ],
+    "pulse": [
+     9
+    ],
+    "vomit_type": [
+     2
+    ]
+   },
+   "reference": {
+    "pain": [
+     6
+    ],
+    "menstrual": [
+     3
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "当归四逆汤证＋内有久寒（呕涎沫/腹痛）。"
+  },
+  {
+   "name": "吴茱萸汤",
+   "meridian": "厥阴",
+   "required": {
+    "temperature": [
+     6,
+     7
+    ],
+    "vomit_type": [
+     2
+    ]
+   },
+   "reference": {
+    "pain": [
+     17
+    ],
+    "energy": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "三联征：干呕吐涎沫＋巅顶痛＋手足厥冷。"
+  },
+  {
+   "name": "白头翁汤",
+   "meridian": "厥阴",
+   "required": {
+    "stool": [
+     6
+    ],
+    "pain": [
+     7
+    ]
+   },
+   "reference": {
+    "pulse": [
+     4
+    ],
+    "thirst": [
+     2
+    ],
+    "temperature": [
+     1
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "下利脓血色鲜＋里急后重＋腹痛 → 热毒痢疾。"
+  },
+  {
+   "name": "白头翁加甘草阿胶汤",
+   "meridian": "厥阴",
+   "required": {
+    "stool": [
+     6
+    ],
+    "pain": [
+     7
+    ]
+   },
+   "reference": {
+    "pulse": [
+     9
+    ],
+    "energy": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "白头翁汤证＋产后气血虚 → 加甘草阿胶扶正。"
+  },
+  {
+   "name": "瓜蒂散",
+   "meridian": "厥阴",
+   "required": {},
+   "reference": {
+    "appetite": [
+     8
+    ]
+   },
+   "extRequired": [
+    "chest_hard_full"
+   ],
+   "extReference": [
+    "qi_rush_throat"
+   ],
+   "differential": "胸中痞硬＋气上冲咽喉 → 痰食壅塞，因势利导。"
+  },
+  {
+   "name": "栝蒌桂枝汤",
+   "meridian": "金匮",
+   "required": {
+    "temperature": [
+     1
+    ],
+    "pain": [
+     4
+    ]
+   },
+   "reference": {
+    "pulse": [
+     2,
+     3
+    ],
+    "sweating": [
+     2,
+     4
+    ]
+   },
+   "extRequired": [
+    "neck_stiff"
+   ],
+   "extReference": [],
+   "differential": "有汗＋身体强几几 → 柔痉（痉病津亏）。"
+  },
+  {
+   "name": "麻黄加术汤",
+   "meridian": "金匮",
+   "required": {
+    "temperature": [
+     7
+    ],
+    "sweating": [
+     1
+    ],
+    "pain": [
+     8
+    ]
+   },
+   "reference": {
+    "pulse": [
+     1,
+     8
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "麻黄汤证＋湿家身烦痛 → 发汗兼祛湿。"
+  },
+  {
+   "name": "麻杏薏甘汤",
+   "meridian": "金匮",
+   "required": {
+    "pain": [
+     8
+    ],
+    "temperature": [
+     1
+    ]
+   },
+   "reference": {
+    "sweating": [
+     2
+    ],
+    "pulse": [
+     1
+    ]
+   },
+   "extRequired": [],
+   "extReference": [
+    "joint_noon_worse"
+   ],
+   "differential": "一身尽疼＋发热日晡加剧 → 风湿化热。"
+  },
+  {
+   "name": "防己黄芪汤",
+   "meridian": "金匮",
+   "required": {
+    "sweating": [
+     2,
+     4
+    ]
+   },
+   "reference": {
+    "temperature": [
+     7
+    ],
+    "urine": [
+     5
+    ],
+    "pulse": [
+     11
+    ],
+    "pain": [
+     8
+    ]
+   },
+   "extRequired": [
+    "edema"
+   ],
+   "extReference": [],
+   "differential": "汗出恶风＋身重浮肿 → 表虚风湿。"
+  },
+  {
+   "name": "桂枝附子汤",
+   "meridian": "金匮",
+   "required": {
+    "temperature": [
+     7
+    ],
+    "pain": [
+     8
+    ]
+   },
+   "reference": {
+    "sweating": [
+     1
+    ],
+    "pulse": [
+     1,
+     6,
+     11
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "身体疼烦不能转侧＋不呕不渴 → 风湿在表。"
+  },
+  {
+   "name": "白术附子汤",
+   "meridian": "金匮",
+   "required": {
+    "temperature": [
+     7
+    ],
+    "pain": [
+     8
+    ],
+    "stool": [
+     3
+    ]
+   },
+   "reference": {
+    "sweating": [
+     1
+    ],
+    "pulse": [
+     1,
+     6,
+     11
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "桂枝附子汤证＋大便稀小便自利 → 去桂加术。"
+  },
+  {
+   "name": "甘草附子汤",
+   "meridian": "金匮",
+   "required": {
+    "pain": [
+     8
+    ],
+    "temperature": [
+     7
+    ],
+    "sweating": [
+     2
+    ]
+   },
+   "reference": {
+    "urine": [
+     5
+    ]
+   },
+   "extRequired": [],
+   "extReference": [
+    "tugging_pain"
+   ],
+   "differential": "骨节疼烦掣痛不得屈伸＋汗出短气 → 风湿俱盛。"
+  },
+  {
+   "name": "百合地黄汤",
+   "meridian": "金匮",
+   "required": {
+    "sleep": [
+     4
+    ],
+    "energy": [
+     4
+    ],
+    "thirst": [
+     2,
+     3
+    ]
+   },
+   "reference": {
+    "thirst": [
+     5
+    ],
+    "urine": [
+     6
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "意欲食复不能食＋欲行复不能行＋如寒无寒如热无热 → 百合病。"
+  },
+  {
+   "name": "桂枝芍药知母汤",
+   "meridian": "金匮",
+   "required": {
+    "pain": [
+     8
+    ],
+    "temperature": [
+     7
+    ]
+   },
+   "reference": {
+    "sweating": [
+     2
+    ],
+    "energy": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [
+    "all_joints_pain",
+    "body_emaciated"
+   ],
+   "differential": "诸肢节疼痛＋身体尫羸＋头眩短气 → 风湿历节（偏风湿热）。"
+  },
+  {
+   "name": "乌头汤",
+   "meridian": "金匮",
+   "required": {
+    "pain": [
+     8
+    ],
+    "temperature": [
+     7
+    ]
+   },
+   "reference": {
+    "sweating": [
+     1
+    ],
+    "pain": [
+     9
+    ]
+   },
+   "extRequired": [],
+   "extReference": [
+    "joint_cant_bend"
+   ],
+   "differential": "关节剧痛不可屈伸＋不汗出 → 寒湿历节。"
+  },
+  {
+   "name": "黄芪桂枝五物汤",
+   "meridian": "金匮",
+   "required": {
+    "pain": [
+     14
+    ],
+    "temperature": [
+     6
+    ]
+   },
+   "reference": {
+    "sweating": [
+     2
+    ],
+    "pulse": [
+     6
+    ]
+   },
+   "extRequired": [],
+   "extReference": [
+    "limb_numb"
+   ],
+   "differential": "肌肤麻木不仁＋脉微涩 → 血痹。与当归四逆区别：以麻木非冷痛。"
+  },
+  {
+   "name": "桂枝加龙骨牡蛎汤",
+   "meridian": "金匮",
+   "required": {
+    "sweating": [
+     3,
+     4
+    ],
+    "pain": [
+     18
+    ]
+   },
+   "reference": {
+    "sleep": [
+     5
+    ],
+    "menstrual": [
+     8
+    ],
+    "energy": [
+     2
+    ],
+    "temperature": [
+     6
+    ],
+    "pulse": [
+     9,
+     10
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "失精家＋少腹弦急＋目眩发落 → 虚劳失精。"
+  },
+  {
+   "name": "八味肾气丸",
+   "meridian": "金匮",
+   "required": {
+    "temperature": [
+     6
+    ],
+    "pain": [
+     20
+    ],
+    "urine": [
+     4
+    ]
+   },
+   "reference": {
+    "energy": [
+     2
+    ],
+    "menstrual": [
+     8
+    ],
+    "pulse": [
+     10,
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "腰痛脚软＋下半身冷＋夜尿 → 肾阳不足。"
+  },
+  {
+   "name": "酸枣仁汤",
+   "meridian": "金匮",
+   "required": {
+    "sleep": [
+     4
+    ],
+    "temperature": [
+     2
+    ]
+   },
+   "reference": {
+    "energy": [
+     2,
+     4
+    ],
+    "pulse": [
+     9
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "虚劳虚烦不得眠 → 肝血虚。与黄连阿胶区别：酸枣仁偏血虚。"
+  },
+  {
+   "name": "大黄䗪虫丸",
+   "meridian": "金匮",
+   "required": {
+    "pain": [
+     6
+    ],
+    "menstrual": [
+     3,
+     4
+    ]
+   },
+   "reference": {
+    "energy": [
+     2
+    ],
+    "pulse": [
+     6
+    ]
+   },
+   "extRequired": [],
+   "extReference": [
+    "skin_rough"
+   ],
+   "differential": "五劳虚极羸瘦＋腹满不能食＋肌肤甲错 → 干血劳。"
+  },
+  {
+   "name": "薯蓣丸",
+   "meridian": "金匮",
+   "required": {
+    "energy": [
+     2
+    ],
+    "temperature": [
+     7
+    ]
+   },
+   "reference": {
+    "pain": [
+     9
+    ],
+    "sweating": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "虚劳诸不足＋风气百疾 → 扶正祛邪。"
+  },
+  {
+   "name": "射干麻黄汤",
+   "meridian": "金匮",
+   "required": {
+    "temperature": [
+     7
+    ]
+   },
+   "reference": {
+    "sweating": [
+     1
+    ],
+    "energy": [
+     2
+    ]
+   },
+   "extRequired": [
+    "cough_wheeze"
+   ],
+   "extReference": [],
+   "differential": "咳而上气＋喉中水鸡声 → 寒饮郁肺。"
+  },
+  {
+   "name": "皂荚丸",
+   "meridian": "金匮",
+   "required": {},
+   "reference": {},
+   "extRequired": [],
+   "extReference": [
+    "wheeze_no_lie"
+   ],
+   "differential": "咳逆上气＋时时吐浊但坐不得眠 → 痰浊壅肺。"
+  },
+  {
+   "name": "麦门冬汤",
+   "meridian": "金匮",
+   "required": {
+    "temperature": [
+     2
+    ]
+   },
+   "reference": {
+    "thirst": [
+     2
+    ],
+    "energy": [
+     2
+    ]
+   },
+   "extRequired": [
+    "cough_wheeze"
+   ],
+   "extReference": [],
+   "differential": "火逆上气＋咽喉不利 → 虚火上炎。与甘草干姜汤区别：此为虚热。"
+  },
+  {
+   "name": "葶苈大枣泻肺汤",
+   "meridian": "金匮",
+   "required": {},
+   "reference": {
+    "temperature": [
+     1
+    ],
+    "sweating": [
+     1
+    ]
+   },
+   "extRequired": [
+    "chest_full_no_lie"
+   ],
+   "extReference": [],
+   "differential": "肺痈喘不得卧＋胸满胀 → 实邪壅肺。"
+  },
+  {
+   "name": "越婢加半夏汤",
+   "meridian": "金匮",
+   "required": {
+    "temperature": [
+     1
+    ]
+   },
+   "reference": {
+    "sweating": [
+     2
+    ],
+    "pulse": [
+     1
+    ]
+   },
+   "extRequired": [
+    "cough_wheeze"
+   ],
+   "extReference": [],
+   "differential": "咳而上气＋其人喘＋目如脱状 → 饮热郁肺。"
+  },
+  {
+   "name": "栝蒌薤白白酒汤",
+   "meridian": "金匮",
+   "required": {
+    "pain": [
+     16
+    ],
+    "pulse": [
+     7
+    ]
+   },
+   "reference": {
+    "energy": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "胸痹喘息咳唾短气 → 胸阳不振痰阻。"
+  },
+  {
+   "name": "栝蒌薤白半夏汤",
+   "meridian": "金匮",
+   "required": {
+    "pain": [
+     16
+    ]
+   },
+   "reference": {
+    "pulse": [
+     7
+    ],
+    "energy": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "比栝蒌薤白白酒汤更重 → 痰浊更甚。"
+  },
+  {
+   "name": "枳实薤白桂枝汤",
+   "meridian": "金匮",
+   "required": {
+    "pain": [
+     16
+    ]
+   },
+   "reference": {
+    "pulse": [
+     7
+    ]
+   },
+   "extRequired": [
+    "hypochondriac_qi_rise"
+   ],
+   "extReference": [],
+   "differential": "心中痞＋留气结在胸 → 气滞偏重。"
+  },
+  {
+   "name": "人参汤",
+   "meridian": "金匮",
+   "required": {
+    "pain": [
+     16
+    ],
+    "temperature": [
+     6
+    ]
+   },
+   "reference": {
+    "pain": [
+     10
+    ],
+    "energy": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "胸痹＋心中痞＋胁下逆抢心 → 偏虚寒（即理中丸方）。"
+  },
+  {
+   "name": "茯苓杏仁甘草汤",
+   "meridian": "金匮",
+   "required": {
+    "pain": [
+     16
+    ],
+    "urine": [
+     5
+    ]
+   },
+   "reference": {},
+   "extRequired": [],
+   "extReference": [],
+   "differential": "胸痹短气＋水饮在肺。"
+  },
+  {
+   "name": "橘枳姜汤",
+   "meridian": "金匮",
+   "required": {},
+   "reference": {},
+   "extRequired": [],
+   "extReference": [
+    "chest_qi_block"
+   ],
+   "differential": "与茯苓杏仁甘草汤区别：橘枳姜无胸痛，偏痞满气滞在胃。"
+  },
+  {
+   "name": "薏苡附子散",
+   "meridian": "金匮",
+   "required": {
+    "pain": [
+     16
+    ]
+   },
+   "reference": {
+    "temperature": [
+     6
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "胸痹缓急（时缓时急）→ 寒湿。"
+  },
+  {
+   "name": "乌头赤石脂丸",
+   "meridian": "金匮",
+   "required": {
+    "pain": [
+     16
+    ]
+   },
+   "reference": {
+    "temperature": [
+     6,
+     7
+    ],
+    "pulse": [
+     10
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "心痛彻背背痛彻心不止 → 阴寒痼结。"
+  },
+  {
+   "name": "厚朴七物汤",
+   "meridian": "金匮",
+   "required": {
+    "pain": [
+     7
+    ],
+    "stool": [
+     2
+    ],
+    "temperature": [
+     1
+    ]
+   },
+   "reference": {
+    "pulse": [
+     1,
+     4
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "腹满＋发热＋便秘 → 表里俱病。"
+  },
+  {
+   "name": "附子粳米汤",
+   "meridian": "金匮",
+   "required": {
+    "vomit_type": [
+     3
+    ]
+   },
+   "reference": {
+    "temperature": [
+     6,
+     7
+    ],
+    "appetite": [
+     8
+    ]
+   },
+   "extRequired": [
+    "abdomen_cold_thunder"
+   ],
+   "extReference": [],
+   "differential": "腹中寒气雷鸣切痛＋胸胁逆满 → 脾胃虚寒。"
+  },
+  {
+   "name": "厚朴三物汤",
+   "meridian": "金匮",
+   "required": {
+    "pain": [
+     7
+    ],
+    "stool": [
+     2
+    ]
+   },
+   "reference": {
+    "pulse": [
+     4
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "痛而闭 → 以痛为主（区别于小承气以满为主）。"
+  },
+  {
+   "name": "大建中汤",
+   "meridian": "金匮",
+   "required": {
+    "vomit_type": [
+     5
+    ]
+   },
+   "reference": {
+    "temperature": [
+     6,
+     7
+    ]
+   },
+   "extRequired": [
+    "chest_heart_great_cold"
+   ],
+   "extReference": [
+    "abdomen_full"
+   ],
+   "differential": "心胸中大寒痛＋上下痛不可触近＋呕 → 大寒大虚。"
+  },
+  {
+   "name": "大黄附子汤",
+   "meridian": "金匮",
+   "required": {
+    "temperature": [
+     1,
+     7
+    ]
+   },
+   "reference": {
+    "pulse": [
+     7
+    ],
+    "stool": [
+     2
+    ]
+   },
+   "extRequired": [
+    "hypochondriac_partial_pain"
+   ],
+   "extReference": [],
+   "differential": "胁下偏痛发热＋脉紧弦 → 寒积。"
+  },
+  {
+   "name": "赤丸",
+   "meridian": "金匮",
+   "required": {
+    "temperature": [
+     6
+    ]
+   },
+   "reference": {
+    "appetite": [
+     8
+    ]
+   },
+   "extRequired": [
+    "abdomen_pain"
+   ],
+   "extReference": [],
+   "differential": "寒气厥逆腹痛 → 寒饮。"
+  },
+  {
+   "name": "大乌头煎",
+   "meridian": "金匮",
+   "required": {
+    "temperature": [
+     7
+    ]
+   },
+   "reference": {},
+   "extRequired": [
+    "periumbilical_pain"
+   ],
+   "extReference": [],
+   "differential": "寒疝绕脐痛＋手足厥冷＋脉沉紧 → 沉寒痼冷。"
+  },
+  {
+   "name": "当归生姜羊肉汤",
+   "meridian": "金匮",
+   "required": {
+    "pain": [
+     6
+    ],
+    "temperature": [
+     7
+    ]
+   },
+   "reference": {
+    "menstrual": [
+     3
+    ],
+    "energy": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "寒疝腹痛＋胁痛里急 → 血虚有寒。"
+  },
+  {
+   "name": "乌头桂枝汤",
+   "meridian": "金匮",
+   "required": {
+    "temperature": [
+     7
+    ]
+   },
+   "reference": {
+    "sweating": [
+     1
+    ]
+   },
+   "extRequired": [
+    "abdomen_pain"
+   ],
+   "extReference": [
+    "limb_numb"
+   ],
+   "differential": "寒疝腹痛＋手足不仁＋身疼痛 → 内外皆寒。"
+  },
+  {
+   "name": "旋覆花汤",
+   "meridian": "金匮",
+   "required": {},
+   "reference": {
+    "energy": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [
+    "liver_attachment"
+   ],
+   "differential": "肝着 → 常欲蹈其胸上。"
+  },
+  {
+   "name": "甘姜苓术汤",
+   "meridian": "金匮",
+   "required": {
+    "pain": [
+     20
+    ],
+    "temperature": [
+     7
+    ],
+    "urine": [
+     7
+    ]
+   },
+   "reference": {
+    "energy": [
+     2
+    ],
+    "thirst": [
+     1
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "腰以下冷痛＋腰重如带五千钱＋小便清长 → 寒湿着于腰部（肾着汤）。"
+  },
+  {
+   "name": "甘遂半夏汤",
+   "meridian": "金匮",
+   "required": {
+    "stool": [
+     2
+    ]
+   },
+   "reference": {},
+   "extRequired": [
+    "epigastric_solid_full"
+   ],
+   "extReference": [],
+   "differential": "心下坚满＋利反快 → 留饮（攻逐）。"
+  },
+  {
+   "name": "十枣汤",
+   "meridian": "金匮",
+   "required": {
+    "urine": [
+     5
+    ]
+   },
+   "reference": {
+    "sweating": [
+     2
+    ],
+    "pulse": [
+     5
+    ]
+   },
+   "extRequired": [
+    "suspended_fluid"
+   ],
+   "extReference": [],
+   "differential": "悬饮＋咳唾引痛＋心下痞硬 → 攻逐水饮。"
+  },
+  {
+   "name": "木防己汤",
+   "meridian": "金匮",
+   "required": {
+    "temperature": [
+     1
+    ]
+   },
+   "reference": {
+    "urine": [
+     5
+    ],
+    "pulse": [
+     4
+    ]
+   },
+   "extRequired": [
+    "epigastric_hard_solid"
+   ],
+   "extReference": [],
+   "differential": "膈间支饮＋喘满心下痞坚＋面色黧黑 → 攻补兼施。"
+  },
+  {
+   "name": "泽泻汤",
+   "meridian": "金匮",
+   "required": {
+    "pain": [
+     19
+    ]
+   },
+   "reference": {},
+   "extRequired": [],
+   "extReference": [],
+   "differential": "心下有支饮＋其人苦冒眩 → 水饮上冒。比苓桂术甘更重。"
+  },
+  {
+   "name": "小半夏汤",
+   "meridian": "金匮",
+   "required": {
+    "vomit_type": [
+     2
+    ],
+    "thirst": [
+     1
+    ]
+   },
+   "reference": {},
+   "extRequired": [],
+   "extReference": [],
+   "differential": "呕家＋不渴 → 痰饮呕吐基本方。"
+  },
+  {
+   "name": "小半夏加茯苓汤",
+   "meridian": "金匮",
+   "required": {
+    "vomit_type": [
+     2
+    ],
+    "pain": [
+     19
+    ]
+   },
+   "reference": {
+    "urine": [
+     5
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "小半夏汤证＋眩悸 → 水饮更甚。"
+  },
+  {
+   "name": "己椒苈黄丸",
+   "meridian": "金匮",
+   "required": {
+    "stool": [
+     2
+    ]
+   },
+   "reference": {
+    "thirst": [
+     2
+    ],
+    "urine": [
+     5
+    ]
+   },
+   "extRequired": [
+    "abdomen_full"
+   ],
+   "extReference": [],
+   "differential": "腹满＋口舌干燥＋水走肠间沥沥有声 → 痰饮水走肠间。"
+  },
+  {
+   "name": "文蛤散",
+   "meridian": "金匮",
+   "required": {
+    "thirst": [
+     2
+    ],
+    "urine": [
+     5
+    ]
+   },
+   "reference": {},
+   "extRequired": [],
+   "extReference": [],
+   "differential": "渴欲饮水不止 → 渴。"
+  },
+  {
+   "name": "栝蒌瞿麦丸",
+   "meridian": "金匮",
+   "required": {
+    "temperature": [
+     6
+    ],
+    "thirst": [
+     2
+    ],
+    "urine": [
+     5
+    ]
+   },
+   "reference": {
+    "pulse": [
+     10
+    ],
+    "energy": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "小便不利＋有水气＋其人若渴 → 下寒上燥。"
+  },
+  {
+   "name": "蒲灰散滑石白鱼散茯苓戎盐汤",
+   "meridian": "金匮",
+   "required": {
+    "urine": [
+     5
+    ]
+   },
+   "reference": {},
+   "extRequired": [
+    "lesser_abdomen_full"
+   ],
+   "extReference": [],
+   "differential": "小便不利的三种轻证。"
+  },
+  {
+   "name": "桂枝加黄芪汤",
+   "meridian": "金匮",
+   "required": {
+    "sweating": [
+     2
+    ]
+   },
+   "reference": {
+    "temperature": [
+     7
+    ],
+    "urine": [
+     6
+    ]
+   },
+   "extRequired": [
+    "jaundice"
+   ],
+   "extReference": [],
+   "differential": "黄疸脉浮＋汗出 → 表虚黄汗。"
+  },
+  {
+   "name": "柏叶汤",
+   "meridian": "金匮",
+   "required": {},
+   "reference": {},
+   "extRequired": [],
+   "extReference": [
+    "hematemesis"
+   ],
+   "differential": "吐血不止 → 中气虚寒吐血。"
+  },
+  {
+   "name": "黄土汤",
+   "meridian": "金匮",
+   "required": {
+    "stool": [
+     8
+    ],
+    "temperature": [
+     6
+    ]
+   },
+   "reference": {
+    "pulse": [
+     10,
+     3
+    ],
+    "energy": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [
+    "hematochezia_after"
+   ],
+   "differential": "先便后血＋腹痛喜按 → 脾不统血。"
+  },
+  {
+   "name": "泻心汤",
+   "meridian": "金匮",
+   "required": {
+    "stool": [
+     8
+    ],
+    "temperature": [
+     1
+    ]
+   },
+   "reference": {
+    "thirst": [
+     2
+    ],
+    "energy": [
+     4
+    ]
+   },
+   "extRequired": [],
+   "extReference": [
+    "hematochezia_before"
+   ],
+   "differential": "先血后便＋心烦口渴 → 心火亢盛迫血妄行。"
+  },
+  {
+   "name": "桂枝茯苓丸",
+   "meridian": "金匮",
+   "required": {
+    "menstrual": [
+     3,
+     5
+    ]
+   },
+   "reference": {
+    "pulse": [
+     6
+    ]
+   },
+   "extRequired": [
+    "lesser_abdomen_mass"
+   ],
+   "extReference": [],
+   "differential": "妇人宿有癥病＋漏下不止 → 瘀血癥瘕。"
+  },
+  {
+   "name": "胶艾汤",
+   "meridian": "金匮",
+   "required": {
+    "menstrual": [
+     4,
+     3
+    ],
+    "temperature": [
+     6
+    ]
+   },
+   "reference": {
+    "pulse": [
+     9
+    ],
+    "energy": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "妇人漏下或半产后下血不止 → 冲任虚损。"
+  },
+  {
+   "name": "当归芍药散",
+   "meridian": "金匮",
+   "required": {
+    "pain": [
+     6
+    ],
+    "menstrual": [
+     3,
+     5
+    ]
+   },
+   "reference": {
+    "urine": [
+     5
+    ],
+    "energy": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "妇人腹中㽲痛 → 肝脾不和血水互结。"
+  },
+  {
+   "name": "干姜人参半夏丸",
+   "meridian": "金匮",
+   "required": {
+    "vomit_type": [
+     4
+    ],
+    "thirst": [
+     1,
+     3
+    ]
+   },
+   "reference": {
+    "temperature": [
+     6
+    ],
+    "energy": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [
+    "pregnancy"
+   ],
+   "differential": "妊娠呕吐不止 → 胃虚寒饮。"
+  },
+  {
+   "name": "当归贝母苦参丸",
+   "meridian": "金匮",
+   "required": {
+    "urine": [
+     5
+    ],
+    "menstrual": [
+     1
+    ]
+   },
+   "reference": {},
+   "extRequired": [],
+   "extReference": [],
+   "differential": "妊娠小便难 → 血虚热郁。"
+  },
+  {
+   "name": "葵子茯苓散",
+   "meridian": "金匮",
+   "required": {
+    "urine": [
+     5
+    ],
+    "temperature": [
+     1
+    ]
+   },
+   "reference": {},
+   "extRequired": [],
+   "extReference": [],
+   "differential": "妊娠有水气身重小便不利。"
+  },
+  {
+   "name": "当归散",
+   "meridian": "金匮",
+   "required": {
+    "menstrual": [
+     1,
+     2
+    ],
+    "temperature": [
+     1
+    ]
+   },
+   "reference": {},
+   "extRequired": [],
+   "extReference": [],
+   "differential": "妊娠常服 → 养血安胎。"
+  },
+  {
+   "name": "白术散",
+   "meridian": "金匮",
+   "required": {
+    "menstrual": [
+     1,
+     2
+    ],
+    "temperature": [
+     7
+    ]
+   },
+   "reference": {},
+   "extRequired": [],
+   "extReference": [],
+   "differential": "妊娠养胎 → 偏寒湿。"
+  },
+  {
+   "name": "枳实芍药散",
+   "meridian": "金匮",
+   "required": {
+    "pain": [
+     7
+    ]
+   },
+   "reference": {},
+   "extRequired": [],
+   "extReference": [],
+   "differential": "产后腹痛烦满不得卧 → 气滞血瘀。"
+  },
+  {
+   "name": "下瘀血汤",
+   "meridian": "金匮",
+   "required": {
+    "pain": [
+     7
+    ],
+    "menstrual": [
+     3
+    ]
+   },
+   "reference": {
+    "stool": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [
+    "lesser_abdomen_pain"
+   ],
+   "differential": "产后腹痛有干血著脐下 → 瘀血内结。"
+  },
+  {
+   "name": "竹叶汤",
+   "meridian": "金匮",
+   "required": {
+    "temperature": [
+     7
+    ]
+   },
+   "reference": {
+    "sweating": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "产后中风发热面赤 → 产后正虚感风。"
+  },
+  {
+   "name": "竹皮大丸",
+   "meridian": "金匮",
+   "required": {
+    "energy": [
+     4
+    ],
+    "temperature": [
+     1
+    ]
+   },
+   "reference": {},
+   "extRequired": [],
+   "extReference": [],
+   "differential": "妇人乳中虚烦乱呕逆。"
+  },
+  {
+   "name": "温经汤",
+   "meridian": "金匮",
+   "required": {
+    "menstrual": [
+     3,
+     4,
+     5
+    ],
+    "pain": [
+     6
+    ]
+   },
+   "reference": {
+    "temperature": [
+     6,
+     7,
+     2
+    ],
+    "pulse": [
+     9
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "妇人年五十所下利数十日不止＋唇口干燥＋少腹里急 → 冲任虚寒兼瘀。"
+  },
+  {
+   "name": "土瓜根散",
+   "meridian": "金匮",
+   "required": {
+    "menstrual": [
+     5
+    ]
+   },
+   "reference": {},
+   "extRequired": [],
+   "extReference": [
+    "lesser_abdomen_pain"
+   ],
+   "differential": "经水不利 → 瘀血。"
+  },
+  {
+   "name": "大黄甘遂汤",
+   "meridian": "金匮",
+   "required": {
+    "menstrual": [
+     5
+    ]
+   },
+   "reference": {},
+   "extRequired": [
+    "lesser_abdomen_full"
+   ],
+   "extReference": [],
+   "differential": "妇人少腹满如敦状＋小便微难 → 水血俱结。"
+  },
+  {
+   "name": "矾石散",
+   "meridian": "金匮",
+   "required": {},
+   "reference": {},
+   "extRequired": [],
+   "extReference": [
+    "leukorrhea"
+   ],
+   "differential": "经水闭不利＋脏坚癖不止。"
+  },
+  {
+   "name": "红蓝花酒",
+   "meridian": "金匮",
+   "required": {
+    "menstrual": [
+     3
+    ],
+    "pain": [
+     6
+    ]
+   },
+   "reference": {},
+   "extRequired": [],
+   "extReference": [],
+   "differential": "妇人腹中血气刺痛 → 活血止痛。"
+  },
+  {
+   "name": "蛇床子散",
+   "meridian": "金匮",
+   "required": {},
+   "reference": {},
+   "extRequired": [],
+   "extReference": [
+    "leukorrhea",
+    "vulva_cold"
+   ],
+   "differential": "阴寒 → 温阴中坐药。"
+  },
+  {
+   "name": "狼牙汤",
+   "meridian": "金匮",
+   "required": {},
+   "reference": {},
+   "extRequired": [],
+   "extReference": [
+    "leukorrhea",
+    "vulva_ulcer"
+   ],
+   "differential": "阴中蚀疮烂。"
+  },
+  {
+   "name": "半夏厚朴汤",
+   "meridian": "金匮",
+   "required": {
+    "pain": [
+     15
+    ],
+    "energy": [
+     2
+    ]
+   },
+   "reference": {
+    "appetite": [
+     8
+    ],
+    "vomit_type": [
+     1,
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "妇人咽中如有炙脔 → 痰气郁结。"
+  },
+  {
+   "name": "甘麦大枣汤",
+   "meridian": "金匮",
+   "required": {
+    "energy": [
+     4
+    ],
+    "sleep": [
+     5
+    ]
+   },
+   "reference": {
+    "energy": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "妇人脏躁喜悲伤欲哭 → 心脾两虚。"
+  },
+  {
+   "name": "三物备急丸",
+   "meridian": "金匮",
+   "required": {
+    "stool": [
+     2
+    ]
+   },
+   "reference": {},
+   "extRequired": [
+    "heart_abdomen_acute"
+   ],
+   "extReference": [],
+   "differential": "心腹卒暴百病 → 寒实急证。"
+  },
+  {
+   "name": "天雄散",
+   "meridian": "金匮",
+   "required": {
+    "temperature": [
+     6
+    ],
+    "pain": [
+     20
+    ],
+    "menstrual": [
+     8
+    ]
+   },
+   "reference": {
+    "urine": [
+     4
+    ],
+    "energy": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "阳痿腰冷 → 肾阳虚。"
+  },
+  {
+   "name": "黄芩加半夏生姜汤",
+   "meridian": "金匮",
+   "required": {
+    "stool": [
+     3
+    ],
+    "vomit_type": [
+     2
+    ]
+   },
+   "reference": {
+    "pulse": [
+     4
+    ],
+    "thirst": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "热利＋干呕 → 太阳少阳合病下利。"
+  },
+  {
+   "name": "大半夏汤",
+   "meridian": "金匮",
+   "required": {
+    "vomit_type": [
+     6
+    ]
+   },
+   "reference": {
+    "energy": [
+     2
+    ],
+    "appetite": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "胃反呕吐 → 虚寒胃反。"
+  },
+  {
+   "name": "大黄甘草汤",
+   "meridian": "金匮",
+   "required": {
+    "vomit_type": [
+     5
+    ]
+   },
+   "reference": {
+    "stool": [
+     2
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "食已即吐 → 胃热上冲。与干姜芩连人参汤区别：偏实热便秘。"
+  },
+  {
+   "name": "茯苓泽泻汤",
+   "meridian": "金匮",
+   "required": {
+    "vomit_type": [
+     5
+    ]
+   },
+   "reference": {
+    "thirst": [
+     2
+    ],
+    "urine": [
+     5
+    ]
+   },
+   "extRequired": [],
+   "extReference": [],
+   "differential": "渴欲饮水＋水入则吐 → 与五苓散区别：呕重渴重。"
+  }
+ ]
+}
