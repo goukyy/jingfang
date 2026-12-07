@@ -32,11 +32,20 @@
 
 | 方式 | 操作 | 适合 |
 |---|---|---|
-| 在线演示 | 打开本仓库的 GitHub Pages（若已启用） | 快速体验、分享链接 |
-| 本地 HTML | 直接双击 `index.html`（现代浏览器） | 零安装、桌面端 |
+| **PWA（推荐）** | 浏览器打开在线地址 → 菜单里选「安装应用 / 添加到主屏幕」 | 免安装、可分享链接、断网可用 |
+| 在线演示 | 直接打开本仓库的 GitHub Pages | 快速体验 |
+| 本地 HTML | 双击 `index.html`（现代浏览器） | 零安装桌面端；`file://` 下不启用 SW，但应用本身仍离线可用 |
 | Android | 下载 `releases/` 下的 APK，允许「未知来源」后安装 | 安卓手机/平板离线使用 |
 
 APK 为 **debug 签名**，包名 `com.goukyy.jingfang.tcm`，最低 Android 7.0，适合内部试用，不适合上架应用市场。
+
+### PWA 安装与离线
+
+- **安装**：用 Chrome / Edge / 安卓浏览器打开在线地址，地址栏会出现「安装」图标，或在浏览器菜单选「安装应用」；iOS Safari 用「添加到主屏幕」。安装后以独立窗口启动，无浏览器地址栏。
+- **离线**：首次联网打开后，`sw.js` 会把页面、清单与图标（约 14MB）写入缓存，之后断网也能完整使用（已实测断网重载可用）。
+- **更新**：页面改动后需同步递增 `sw.js` 顶部的 `CACHE` 版本号（当前 `jingfang-v5-pwa-1`），新版本激活时会自动清理旧缓存。
+- **图标与元数据**：`manifest.json` 提供名称、主题色与 192/512 图标（含 maskable 版）；`src/inject_pwa.py` 可幂等重建图标与注入代码，重复运行不会产生重复标签。
+- **原生包内**：APK 的 WebView 环境（`capacitor://`/`file://`）不注册 Service Worker，完全不影响原有用法；页面数据本来就是内嵌离线可用的。
 
 ---
 
@@ -60,10 +69,13 @@ APK 为 **debug 签名**，包名 `com.goukyy.jingfang.tcm`，最低 Android 7.0
 ```
 jingfang-repo/
 ├── index.html                 # 五语言完整离线应用（单文件）
+├── manifest.json              # PWA 清单（名称/主题色/图标）
+├── sw.js                      # Service Worker（离线缓存）
+├── icons/                     # PWA 图标 192 / 512 / maskable-512
 ├── releases/                  # Android APK
 ├── screenshots/               # 五语言/导览/四诊/检索截图
 ├── docs/                      # 使用说明、需求规格、知识地图、数据总账
-├── src/                       # 原创生成脚本与释义词典、六经规则
+├── src/                       # 原创脚本：i18n 生成、释义词典、六经规则、PWA 注入
 ├── NOTICE.md                  # 上游署名与第三方数据说明
 └── LICENSE                    # MulanPSL-2.0 全文
 ```
